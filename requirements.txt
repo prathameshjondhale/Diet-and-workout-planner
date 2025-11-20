@@ -1,0 +1,7 @@
+streamlit
+groq
+fpdf
+python-dotenv
+crewai
+crewai-tools
+pydantic
